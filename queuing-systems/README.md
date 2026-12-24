@@ -75,18 +75,18 @@ Raw data is not included in this repository. See "How to run".
 
 ## How to run
 
-The notebook was developed on Kaggle with the data stored as Kaggle datasets, so the file paths in the first cells point to `/kaggle/input/...`. To run it elsewhere:
+The notebook was developed on Kaggle with the data stored as Kaggle datasets, so the file paths in the first cells point to `/kaggle/input/datasets/promiseadesina/queue-managemant`. To run it elsewhere:
 
 ```bash
 pip install -r requirements.txt
 jupyter notebook queuing-systems-analysis.ipynb
 ```
 
-Place your data files in a `data/` folder and update the paths in the data-loading cells.
+
 
 ## Team and my role
 
-Group project. My role: project leader and data analyst. Add the names of your teammates here.
+Group project. My role: project leader and data analyst. 
 
 ## Tools
 
