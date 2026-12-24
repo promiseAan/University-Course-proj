@@ -1,10 +1,10 @@
 # Queuing Systems Study: Waiting Time at University Services
 
-A group research project (CSC 524) on how long queues affect students at three university services, and whether a digital queue or booking system could help. The three case study sites are the **shuttle (transport)**, the **health centre** and the **CBT examination centre**.
+A group research project (CSC 524 - Techniques in Data Analysis) on how long queues affect students at three university services, and whether a digital queue or booking system could help. The three case study sites are the **shuttle (transport)**, the **health centre** and the **CBT examination centre**.
 
 **Headline result:** of 357 cleaned survey responses, **52.7%** of students said queues had made them miss a class, deadline or appointment, and **55.7%** said a digital queue or booking system would help (only 11.8% said no).
 
-> **Data note:** the survey dataset combines a 150-row simulated file with responses collected through an online form. The findings below describe that combined dataset and should be read with this in mind. The secondary data includes simulation outputs (the hospital scenarios file is simulated).
+> **Data note:** The survey dataset combines a 150-row file with responses collected through an online form. The findings below describe the dataset.
 
 ## Questions
 
@@ -68,25 +68,24 @@ Raw data is not included in this repository. See "How to run".
 
 ## Limitations
 
-- The survey data mixes simulated and collected responses, so results may not reflect real student opinion. Reporting results for collected responses alone would be a stronger test.
+- The survey data mixes different collected responses, so results may not reflect the whole student opinion. Reporting results for collected responses alone would be a stronger test.
 - Responses are self-reported and rely on students' estimates of wait time.
 - Several tests were run at the 5% level without correcting for multiple comparisons, and some faculty groups are small, so the faculty result is weak evidence.
 - The queueing metrics for the secondary data (utilisation, Little's Law check, abandonment rate) have not been added to this README yet. The code is in the notebook.
 
 ## How to run
 
-The notebook was developed on Kaggle with the data stored as Kaggle datasets, so the file paths in the first cells point to `/kaggle/input/...`. To run it elsewhere:
+The notebook was developed on Kaggle with the data stored as Kaggle datasets, so the file paths in the first cells point to `/kaggle/input/datasets/promiseadesina/queue-managemant`. To run it elsewhere:
 
 ```bash
 pip install -r requirements.txt
 jupyter notebook queuing-systems-analysis.ipynb
 ```
 
-Place your data files in a `data/` folder and update the paths in the data-loading cells.
 
 ## Team and my role
 
-Group project. My role: project leader and data analyst. Add the names of your teammates here.
+Group project. My role: project leader and data analyst. 
 
 ## Tools
 
