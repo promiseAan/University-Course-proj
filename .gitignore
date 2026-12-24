@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (never commit survey responses, large or restricted datasets)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+data/
+
+# Keep small sample files if you add them, named sample_*
+!sample_*.csv
+
+# Editors and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
